@@ -1,0 +1,18 @@
+.aurum_case.db
+# Bancos locais (SQLite / DuckDB)
+*.db
+*.dbf
+*.duckdb
+*.duckdb.wal
+
+# Checkpoints do Jupyter e ambientes Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
